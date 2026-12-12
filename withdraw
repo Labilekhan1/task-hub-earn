@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Withdrawal - TASK HUB EARN</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">TASK HUB EARN</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="plans.html">Plans</a>
+    <a href="transactions.html">Transactions</a>
+  </nav>
+</header>
+
+<main class="container">
+  <h1>Withdrawal Preview</h1>
+  <p class="muted">Example withdrawal screen.</p>
+
+  <div class="notice">
+    Prototype only. No funds are held or transferred.
+    Do not enter real banking or M-Pesa details.
+  </div>
+
+  <div class="card">
+    <h2>Sample Withdrawal</h2>
+    <p><strong>Example balance:</strong> KSh 15,000</p>
+
+    <label for="amount">Example amount (KSh)</label>
+    <input id="amount" type="number" min="1"
+           placeholder="Enter a sample amount">
+
+    <button class="btn" type="button"
+      onclick="document.getElementById('message').textContent =
+      'Preview only — no withdrawal has been requested or processed.'">
+      Preview Withdrawal
+    </button>
+
+    <p id="message" class="muted" aria-live="polite"></p>
+  </div>
+
+  <a class="btn" href="dashboard.html">Back to Dashboard</a>
+</main>
+
+<footer>
+  TASK HUB EARN — Demonstration prototype only.
+</footer>
+
+</body>
+</html>
