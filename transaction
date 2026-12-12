@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TASK HUB EARN | Transactions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">TASK HUB EARN</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="plans.html">Plans</a>
+    <a href="profile.html">Profile</a>
+  </nav>
+</header>
+
+<main class="container">
+
+  <div class="notice">
+    DEMONSTRATION RECORDS ONLY. These entries are not real payments.
+  </div>
+
+  <h1>Transaction History</h1>
+  <p class="muted">Example account activity.</p>
+
+  <div class="card">
+    <table>
+      <thead>
+        <tr>
+          <th>Description</th>
+          <th>Amount</th>
+          <th>Date</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Sample deposit</td>
+          <td>KSh 5,000</td>
+          <td>Example date</td>
+          <td>Demo</td>
+        </tr>
+        <tr>
+          <td>Sample account record</td>
+          <td>KSh 1,500</td>
+          <td>Example date</td>
+          <td>Saved</td>
+        </tr>
+        <tr>
+          <td>Sample account record</td>
+          <td>KSh 3,500</td>
+          <td>Example date</td>
+          <td>Saved</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</main>
+
+<footer>
+  TASK HUB EARN · Demonstration prototype
+</footer>
+
+</body>
+</html>
