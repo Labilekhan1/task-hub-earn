@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TASK HUB EARN | Home</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">TASK HUB EARN</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="plans.html">Plans</a>
+    <a href="login.html">Login</a>
+    <a href="register.html">Register</a>
+  </nav>
+</header>
+
+<main class="container">
+
+  <div class="notice">
+    DEMONSTRATION PLATFORM: This website is a software prototype.
+    It does not accept investments, collect deposits, or promise earnings.
+  </div>
+
+  <section class="hero">
+    <h1>Welcome to TASK HUB EARN</h1>
+    <p>
+      Explore our account dashboard, sample plans and account
+      management features through an interactive demonstration.
+    </p>
+    <a class="btn" href="register.html">Explore Account Preview</a>
+  </section>
+
+  <section>
+    <h2 style="margin-top:35px">Explore Our Platform</h2>
+
+    <div class="grid">
+      <div class="card">
+        <h2>User Dashboard</h2>
+        <p class="muted">
+          View a sample account overview and activity.
+        </p>
+        <a class="btn" href="dashboard.html">View Dashboard</a>
+      </div>
+
+      <div class="card">
+        <h2>Account Plans</h2>
+        <p class="muted">
+          Explore illustrative 30-day and 90-day plans.
+        </p>
+        <a class="btn" href="plans.html">Explore Plans</a>
+      </div>
+
+      <div class="card">
+        <h2>Transactions</h2>
+        <p class="muted">
+          See how sample transaction history is displayed.
+        </p>
+        <a class="btn" href="transactions.html">View History</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div class="card">
+      <h2>Account Management</h2>
+      <p class="muted">
+        Explore profile and account settings.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Transparent Information</h2>
+      <p class="muted">
+        Review the demonstration features and limitations.
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  TASK HUB EARN<br>
+  Demonstration website · No real financial transactions
+</footer>
+
+</body>
+</html>
