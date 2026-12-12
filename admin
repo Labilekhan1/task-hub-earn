@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - TASK HUB EARN</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">TASK HUB EARN</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="transactions.html">Transactions</a>
+  </nav>
+</header>
+
+<main class="container">
+  <h1>Admin Dashboard Preview</h1>
+  <p class="muted">Sample administration overview.</p>
+
+  <div class="notice">
+    Demonstration only. This page has no admin authentication and does not
+    manage real users, payments, deposits, or withdrawals.
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h2>Sample Users</h2>
+      <p>120</p>
+    </div>
+
+    <div class="card">
+      <h2>Sample Records</h2>
+      <p>48</p>
+    </div>
+
+    <div class="card">
+      <h2>Pending Examples</h2>
+      <p>5</p>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:25px;">
+    <h2>Admin Tools</h2>
+    <p><a href="transactions.html">View sample transactions</a></p>
+    <p><a href="plans.html">View sample plans</a></p>
+    <p><a href="dashboard.html">View sample dashboard</a></p>
+  </div>
+</main>
+
+<footer>
+  TASK HUB EARN — Demonstration prototype only.
+</footer>
+
+</body>
+</html>
